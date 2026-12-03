@@ -1,0 +1,11 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+//! Pine output on charts: rendering, report, style view and the script catalog.
+
+pub mod chart_render;
+pub mod geometry;
+pub mod logs_view;
+pub mod report;
+pub mod script_catalog;
+pub mod settings_popover;
+pub mod setup;
+pub mod style_view;

@@ -1,0 +1,11 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+//! iCloud Sync. SQLite stays the source of truth; CloudKit is only a transport. The pure logic
+//! here (policy, records, merge, outbox) knows nothing about CloudKit so it is testable without
+//! Apple credentials. See docs/icloud-sync.md.
+
+pub mod engine;
+pub mod record;
+pub mod transport;
+
+#[cfg(test)]
+mod tests;
